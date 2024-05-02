@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://edfapay.com">
-      <img src="/header.jpg" alt="EdfaPg" width="400px"/>
+      <img src="/logo.jpg" alt="EdfaPg" width="400px"/>
   </a>
 </p>
 
