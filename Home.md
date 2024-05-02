@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://edfapay.com">
-      <img src="../logo.jpg" alt="EdfaPg" width="400px"/>
+      <img src="https://github.com/edfapay/edfapay.softpos.gradle/blob/master/header.jpg" alt="EdfaPg" width="400px"/>
   </a>
 </p>
 
