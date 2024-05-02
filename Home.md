@@ -1,4 +1,4 @@
-# EdfaPay SoftPOS Gradle Plugings
+# EdfaPay SoftPOS Gradle Plugin
 This Plugin helps developer to install the EdfaPay SoftPos SDK and apply configurations to the project followed by their partner code.
 
 ***
@@ -32,7 +32,7 @@ _**Below are the instruction to add permanent environment variable**_
 ***
 
 ### Usage and Documentation
-First apply the plugin in your root build.gradle
+Apply the plugin in your root build.gradle
 
 #### Applying the plugin
 Check for Latest [Version](https://plugins.gradle.org/plugin/com.edfapay.softpos.tools)
@@ -40,7 +40,7 @@ Check for Latest [Version](https://plugins.gradle.org/plugin/com.edfapay.softpos
 Using [plugins DSL](https://docs.gradle.org/current/userguide/plugins.html#sec:plugins_block):
 > ```
 > plugins {
->     id "com.edfapay.softpos.tools" version "<version>" // check versions: https://plugins.gradle.org/plugin/com.edfapay.softpos.tools
+>     id "com.edfapay.softpos.tools" version "<version>"
 > }
 > ```
 Using the [legacy plugin application](https://docs.gradle.org/current/userguide/plugins.html#sec:old_plugin_application):
